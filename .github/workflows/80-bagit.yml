@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:      
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Create BagIt manifest for Example Request
         working-directory: 0.5-DRAFT/example-request 
@@ -69,7 +69,7 @@ jobs:
         run: |
               sha_new=$(git rev-parse HEAD)
               echo $sha_new
-              echo "::set-output name=SHA::$sha_new"
+              echo "SHA=$sha_new" >> "$GITHUB_OUTPUT"
       - name: New commit
         run:
           echo ${{ steps.sha.outputs.SHA }}            
