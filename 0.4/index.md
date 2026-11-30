@@ -25,6 +25,13 @@ This document specifies a profile of [RO-Crate](https://w3id.org/ro/crate) for t
 _The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in BCP 14 [[RFC2119](https://doi.org/10.17487/RFC2119)] [[RFC8174](https://doi.org/10.17487/RFC8174)] when, and only when, they appear in all capitals, as shown here._
 
 
+<div class="bg-yellow-light border border-yellow rounded-2 p-3 mb-4">
+   <h2 class="h3 mb-1">Development moved to Five Safes RO-Crate 1.0</h2>
+  <p class="text-gray-dark">This is a <strong>legacy version</strong> of TRE-FX Five Safes RO-Crate, provided for archival purposes.</p>
+  <p class="text-gray-dark">Current development of this profile is now at <a class="" href="https://esciencelab.org.uk/Five-Safes-RO-Crate/">Five Safes RO-Crate 1.0-DRAFT</a>.</p>
+</div>
+
+
 **Note**: All references to schema.org types/properties/instances use the prefix `http://schema.org/` (not https) to correspond with their official JSON-LD context.
 
 Table of content:
